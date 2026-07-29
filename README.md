@@ -29,11 +29,8 @@ I'm an Artificial Intelligence and Data Science student at Elsewedy University o
 | Project | Description | Technologies |
 |---|---|---|
 | [Hospital Management System](https://github.com/mohamedhalmey100/HOSPITAL-MANAGMENT-SYSTEM) | Desktop application for managing patients, doctors, appointments, records, billing, and rooms. | Java, Swing, JDBC, SQLite |
-| [Real Estate Data Cleaning](https://github.com/mohamedhalmey100/Data-Cleaning-Preprocessing) | Data-quality workflow and dashboard for cleaning and analyzing Egyptian real-estate listings. | Excel, Data Cleaning, Data Analysis |
-| [Customer Loyalty Dashboard](https://github.com/mohamedhalmey100/Customer-Loyalty-Repeat-Business-Dashboard-Power-BI) | Dashboard analyzing repeat bookings, customer satisfaction, and service performance. | Power BI, Business Intelligence |
 | [Library Management Database](https://github.com/mohamedhalmey100/DATABASE-SQL-) | Normalized relational database with an ERD, sample data, and SQL queries. | MySQL, SQL, Database Design |
 | [Python Library Management System](https://github.com/mohamedhalmey100/LIBRARY-MANAGMENT-SYSTEM) | Desktop and command-line workflows for managing books and library users. | Python, Tkinter, JSON |
-| [Restaurant Performance Analysis](https://github.com/mohamedhalmey100/data-analysis) | Interactive dashboard covering sales, expenses, profit, orders, branches, and monthly trends. | Excel, Data Analysis, Dashboarding |
 
 ## Connect With Me
 
