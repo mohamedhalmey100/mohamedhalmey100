@@ -28,9 +28,9 @@ I'm an Artificial Intelligence and Data Science student at Elsewedy University o
 
 | Project | Description | Technologies |
 |---|---|---|
-| [Hospital Management System](https://github.com/mohamedhalmey100/HOSPITAL-MANAGMENT-SYSTEM) | Desktop application for managing patients, doctors, appointments, records, billing, and rooms. | Java, Swing, JDBC, SQLite |
-| [Library Management Database](https://github.com/mohamedhalmey100/DATABASE-SQL-) | Normalized relational database with an ERD, sample data, and SQL queries. | MySQL, SQL, Database Design |
-| [Python Library Management System](https://github.com/mohamedhalmey100/LIBRARY-MANAGMENT-SYSTEM) | Desktop and command-line workflows for managing books and library users. | Python, Tkinter, JSON |
+| [Hospital Management System](https://github.com/mohamedhalmey100/hospital-management-system) | Desktop application for managing patients, doctors, appointments, records, billing, and rooms. | Java, Swing, JDBC, SQLite |
+| [Library Management Database](https://github.com/mohamedhalmey100/library-management-database) | Normalized relational database with an ERD, sample data, and SQL queries. | MySQL, SQL, Database Design |
+| [Python Library Management System](https://github.com/mohamedhalmey100/library-management-system) | Desktop and command-line workflows for managing books and library users. | Python, Tkinter, JSON |
 
 ## Connect With Me
 
