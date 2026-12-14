@@ -7,7 +7,7 @@ I'm an Artificial Intelligence and Data Science student at Elsewedy University o
 ## About Me
 
 - 🎓 B.Sc. in Artificial Intelligence & Data Science - expected 2029
-- 📊 GPA: 3.5 / 4.3
+- 📊 GPA: 3.6 / 4.3
 - 💻 Interested in AI, data science, backend development, and software engineering
 - 🧠 Experienced with object-oriented programming, relational databases, GUI development, data cleaning, and dashboard design
 - 📍 Based in Cairo, Egypt
