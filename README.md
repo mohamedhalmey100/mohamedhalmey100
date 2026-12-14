@@ -1,12 +1,12 @@
 # Hi, I'm Mohamed Halmey 👋
 
-### AI & Data Science Student | Aspiring AI & Software Engineer
+### AI & Data Science Student | Building AI and software projects in Python, Java and SQL
 
-I'm an Artificial Intelligence and Data Science student at Elsewedy University of Technology, building practical software and data projects with Python, Java, SQL, Excel, and Power BI.
+I'm an Artificial Intelligence and Data Science student at Elsewedy University of Technology, building practical software, data and AI projects: desktop applications, relational databases, and a retrieval-augmented assistant.
 
 ## About Me
 
-- 🎓 B.Sc. in Artificial Intelligence & Data Science — expected 2029
+- 🎓 B.Sc. in Artificial Intelligence & Data Science - expected 2029
 - 📊 GPA: 3.5 / 4.3
 - 💻 Interested in AI, data science, backend development, and software engineering
 - 🧠 Experienced with object-oriented programming, relational databases, GUI development, data cleaning, and dashboard design
@@ -26,11 +26,12 @@ I'm an Artificial Intelligence and Data Science student at Elsewedy University o
 
 ## Featured Projects
 
-| Project | Description | Technologies |
+| Project | What it does | Technologies |
 |---|---|---|
-| [Hospital Management System](https://github.com/mohamedhalmey100/hospital-management-system) | Desktop application for managing patients, doctors, appointments, records, billing, and rooms. | Java, Swing, JDBC, SQLite |
-| [Library Management Database](https://github.com/mohamedhalmey100/library-management-database) | Normalized relational database with an ERD, sample data, and SQL queries. | MySQL, SQL, Database Design |
-| [Python Library Management System](https://github.com/mohamedhalmey100/library-management-system) | Desktop and command-line workflows for managing books and library users. | Python, Tkinter, JSON |
+| [SUTech AI Assistant](https://github.com/mohamedhalmey100/sutech-ai-assistant) | Retrieval-augmented assistant that answers student and applicant questions from the university's own sources, with conversation memory, a voice mode, and user accounts. | Python, Chroma, Gemini, WebSocket |
+| [Hospital Management System](https://github.com/mohamedhalmey100/hospital-management-system) | Desktop application for patients, doctors, staff, appointments, medical records, billing, and rooms. | Java, Swing, JDBC, SQLite |
+| [Library Management Database](https://github.com/mohamedhalmey100/library-management-database) | Normalized relational database with an ERD, sample data, CRUD statements, and reporting queries. | MySQL, SQL, Database Design |
+| [Python Library Management System](https://github.com/mohamedhalmey100/library-management-system) | Desktop and command-line workflows for managing books and library members. | Python, Tkinter, JSON |
 
 ## Connect With Me
 
